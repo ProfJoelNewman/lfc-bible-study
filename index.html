@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" data-text-size="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LFC Online Bible Study · Life Fellowship Church</title>
+  <meta name="description" content="One-tap portal for Life Fellowship Church Online Bible Study. Join Thursday Google Meet at 5:30 PM Eastern, open Google Classroom study guides, join Google Chat, and add weekly calendar reminders.">
+  <meta name="theme-color" content="#7A1118">
+  <meta name="color-scheme" content="light">
+
+  <!-- iOS & Android PWA Meta -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="LFC Study">
+
+  <!-- Open Graph / Text Message Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://profjoelnewman.github.io/lfc-bible-study/">
+  <meta property="og:title" content="LFC Online Bible Study — One-Tap Church App">
+  <meta property="og:description" content="Every Thursday · 5:30–6:30 PM Eastern. Tap to join Google Meet, open Classroom lessons, join Group Chat, or add weekly reminders.">
+  <meta property="og:image" content="https://profjoelnewman.github.io/lfc-bible-study/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LFC Online Bible Study">
+  <meta name="twitter:description" content="Every Thursday · 5:30–6:30 PM Eastern. One-tap portal for Life Fellowship Church.">
+  <meta name="twitter:image" content="https://profjoelnewman.github.io/lfc-bible-study/assets/og-card.png">
+
+  <!-- Icons & Web App Manifest -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top App Bar -->
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="brand-lockup">
+        <img
+          src="assets/lfc-emblem.png"
+          alt="Life Fellowship Church cross emblem"
+          class="brand-emblem"
+          width="42"
+          height="42"
+        >
+        <div class="brand-text">
+          <span class="brand-kicker">Life Fellowship</span>
+          <span class="brand-title">Bible Study</span>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="text-size-group" role="group" aria-label="Text size">
+          <button type="button" class="size-btn" data-size="normal" aria-pressed="true" title="Normal text size">A</button>
+          <button type="button" class="size-btn" data-size="large" aria-pressed="false" title="Larger text size">A+</button>
+          <button type="button" class="size-btn" data-size="xlarge" aria-pressed="false" title="Extra large text size">A++</button>
+        </div>
+        <button type="button" id="header-install-btn" class="header-install-btn" aria-label="Put this app on your phone">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 17v2a2 2 0 002 2h10a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Get App</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation Tabs -->
+    <nav class="desktop-nav" aria-label="Main sections">
+      <div class="desktop-nav-inner">
+        <button type="button" class="nav-tab is-active" data-tab="home" aria-current="page">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5.5v-6.5h-5V21H4a1 1 0 01-1-1v-9.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span>Join Class</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="study">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v17H6.5A2.5 2.5 0 004 22V5.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 016.5 17H20" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <span>This Week's Study</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="help">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.2a2.6 2.6 0 015 .8c0 1.8-2.5 2.2-2.5 3.8M12 17.5h.01" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Easy Help Guide</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="share">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Invite &amp; QR Code</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="app-shell">
+    <!-- Offline Status Banner (hidden while online) -->
+    <div id="offline-banner" class="alert-strip alert-offline" role="status" hidden>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.82a15.91 15.91 0 0120 0M5 12.86a10.94 10.94 0 0114 0M8.5 16.43a5.96 5.96 0 017 0M12 20h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>You are offline right now. Saved info &amp; notes still work — reconnect to join live Google Meet.</span>
+    </div>
+
+    <!-- Optional Pastor Schedule Override Announcement -->
+    <section id="announcement-banner" class="alert-strip alert-announcement" role="region" aria-label="Church announcement" hidden>
+      <div class="alert-content">
+        <strong id="announcement-title">Special Notice</strong>
+        <p id="announcement-message"></p>
+      </div>
+    </section>
+
+    <!-- In-App Browser Warning (Facebook / Messenger / Gmail) -->
+    <div id="inapp-banner" class="alert-strip alert-tip" role="region" aria-label="Browser tip" hidden>
+      <div class="alert-content">
+        <strong>Want to save this as an app icon?</strong>
+        <p id="inapp-message">Tap the menu button (⋯ or Share) and choose <strong>Open in Safari</strong> or <strong>Open in Chrome</strong> first.</p>
+      </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: HOME / JOIN CLASS                                  -->
+    <!-- ========================================================= -->
+    <section id="tab-home" class="tab-panel is-active" aria-labelledby="hero-heading">
+      <!-- HERO: LIVE STATUS + GIANT ONE-TAP MEET BUTTON -->
+      <article id="hero-card" class="hero-card" data-state="upcoming">
+        <div class="hero-top-row">
+          <div id="live-pill" class="status-pill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="live-pill-text">Every Thursday · 5:30 PM Eastern</span>
+          </div>
+          <span id="installed-chip" class="installed-chip" hidden>✓ App Installed</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-heading">Welcome to LFC Bible Study</h1>
+        <p id="countdown-line" class="countdown-line" aria-live="polite">Next class: Thursday at 5:30 PM Eastern</p>
+        <p id="local-time-note" class="local-time-note" hidden></p>
+
+        <!-- THE ONE GIANT CAN'T-MISS-IT BUTTON -->
+        <a
+          id="btn-join-meet"
+          class="cta-primary cta-meet"
+          href="https://meet.google.com/gqi-kxrs-ptb"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="cta-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M15 10l4.55-3.03A1 1 0 0121 7.8v8.4a1 1 0 01-1.45.83L15 14v2a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h8a2 2 0 012 2v2z" fill="currentColor"/></svg>
+          </span>
+          <span class="cta-labels">
+            <span id="meet-btn-title" class="cta-title">Tap Here to Join Google Meet</span>
+            <span id="meet-btn-sub" class="cta-sub">Same link every Thursday · 5:30 – 6:30 PM ET</span>
+          </span>
+          <span class="cta-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <div class="code-bar">
+          <div class="code-info">
+            <span class="code-label">Meet Code (if asked):</span>
+            <code id="meet-code-value" class="code-value">gqi-kxrs-ptb</code>
+          </div>
+          <button type="button" class="btn-copy" data-copy-target="meet">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Copy Code</span>
+          </button>
+        </div>
+
+        <p class="reassurance-note">
+          <strong>New to Google Meet?</strong> Just tap the big Join button above, tap <strong>Allow</strong> for camera &amp; microphone, then tap <strong>Join now</strong>. You can turn your camera off anytime!
+        </p>
+      </article>
+
+      <!-- APP INSTALL CALLOUT CARD (auto-hides once installed) -->
+      <section id="install-card" class="install-card" aria-label="Put app on your phone">
+        <div class="install-card-head">
+          <img src="assets/icons/icon-192.png" alt="LFC Bible Study App Icon" class="install-preview-icon" width="56" height="56">
+          <div class="install-card-copy">
+            <h2>Put This Button Right on Your Phone</h2>
+            <p id="install-card-desc">Add the LFC Bible Study icon to your Home Screen so you never have to hunt for a link again.</p>
+          </div>
+        </div>
+        <div class="install-card-actions">
+          <button type="button" id="btn-install-now" class="cta-install">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 17v2a2 2 0 002 2h10a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="btn-install-label">Add App to My Home Screen</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- THREE CLEAR COMPANION CARDS -->
+      <div class="section-label-row">
+        <h2 class="section-heading">Everything Else in One Place</h2>
+      </div>
+
+      <div class="action-stack">
+        <!-- 1. GOOGLE CLASSROOM -->
+        <article class="service-card card-classroom">
+          <div class="service-header">
+            <span class="service-badge badge-crimson" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v17H6.5A2.5 2.5 0 004 22V5.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 016.5 17H20M9 8h6M9 12h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Study Guides &amp; Lessons</h3>
+              <p class="service-sub">Google Classroom · Handouts, slides, and past lessons</p>
+            </div>
+          </div>
+
+          <a
+            id="btn-classroom"
+            class="cta-service cta-crimson"
+            href="https://classroom.google.com/c/ODg1OTk0Mjg4NzUz?cjc=gces3v6c"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Open Google Classroom</span>
+            <span class="cta-arrow" aria-hidden="true">›</span>
+          </a>
+
+          <div class="code-bar code-bar-subtle">
+            <div class="code-info">
+              <span class="code-label">Class Join Code:</span>
+              <code id="class-code-value" class="code-value">gces3v6c</code>
+            </div>
+            <button type="button" class="btn-copy" data-copy-target="classroom">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <span>Copy Code</span>
+            </button>
+          </div>
+          <p class="helper-caption">Sign in once with your Google/Gmail account. This link automatically puts you in the class.</p>
+        </article>
+
+        <!-- 2. GOOGLE CHAT -->
+        <article class="service-card card-chat">
+          <div class="service-header">
+            <span class="service-badge badge-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>Weekly Fellowship Group Chat</h3>
+              <p class="service-sub">Google Chat · Ask questions &amp; share prayer requests all week</p>
+            </div>
+          </div>
+
+          <a
+            id="btn-chat"
+            class="cta-service cta-teal"
+            href="https://chat.google.com/room/AAQAHGLaVzw?cls=7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Open Bible Study Chat Room</span>
+            <span class="cta-arrow" aria-hidden="true">›</span>
+          </a>
+        </article>
+
+        <!-- 3. NEVER MISS A THURSDAY: CALENDAR REMINDERS -->
+        <article class="service-card card-calendar">
+          <div class="service-header">
+            <span class="service-badge badge-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>Never Miss a Thursday</h3>
+              <p class="service-sub">Add a weekly reminder with the Google Meet link inside</p>
+            </div>
+          </div>
+
+          <div class="calendar-btn-grid">
+            <a
+              id="btn-gcal"
+              class="cta-service cta-green"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Add to Google Calendar</span>
+              <span class="cta-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <button type="button" id="btn-ics" class="cta-service cta-green-outline">
+              <span>iPhone / Apple / Outlook (.ics)</span>
+              <span class="cta-arrow" aria-hidden="true">↓</span>
+            </button>
+          </div>
+          <p class="helper-caption">Automatically repeats every Thursday 5:30 – 6:30 PM Eastern with 1-day and 30-minute reminders.</p>
+        </article>
+      </div>
+
+      <!-- QUICK PEEK OF THIS WEEK'S LESSON -->
+      <article class="study-teaser-card">
+        <div class="teaser-kicker">THIS WEEK'S FOCUS</div>
+        <h3 id="home-lesson-title">Article VII · Prevenient Grace — Lesson 2: The Grace That Goes Before</h3>
+        <p id="home-lesson-scripture" class="teaser-scripture">John 1:12–13; 16:8–9; Romans 5:6–8, 18, 20; Philippians 2:12–13; Titus 2:11</p>
+        <button type="button" class="link-btn" data-jump-tab="study">Read Lesson Summary &amp; Take Notes ›</button>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: THIS WEEK'S STUDY & PERSONAL NOTES                 -->
+    <!-- ========================================================= -->
+    <section id="tab-study" class="tab-panel" hidden aria-labelledby="study-heading">
+      <article class="surface-card">
+        <span class="eyebrow" id="study-series-title">Foundations of Faith: Nazarene Articles of Faith</span>
+        <h1 id="study-heading" class="page-heading">Article VII · Prevenient Grace</h1>
+        <p id="study-lesson-title" class="lesson-subtitle">Lesson 2: The Grace That Goes Before</p>
+
+        <div class="scripture-box">
+          <span class="scripture-label">Key Scriptures for This Week</span>
+          <p id="study-scripture-text">John 1:12–13; 16:8–9; Romans 5:6–8, 18, 20; Philippians 2:12–13; Titus 2:11</p>
+        </div>
+
+        <p id="study-summary-text" class="body-copy"></p>
+
+        <div class="upnext-pill">
+          <strong>Coming Up Next:</strong> <span id="study-upnext-text"></span>
+        </div>
+
+        <a
+          id="study-classroom-btn"
+          class="cta-service cta-crimson"
+          href="https://classroom.google.com/c/ODg1OTk0Mjg4NzUz?cjc=gces3v6c"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Download Handouts in Google Classroom</span>
+          <span class="cta-arrow" aria-hidden="true">›</span>
+        </a>
+      </article>
+
+      <!-- MY QUESTIONS & NOTES PAD (OFFLINE READY) -->
+      <article class="surface-card">
+        <div class="card-head-row">
+          <div>
+            <h2>My Questions &amp; Study Notes</h2>
+            <p class="muted-copy">Jot down a question during the week so you remember to ask on Thursday. Saved privately right on your device.</p>
+          </div>
+          <span id="notes-status" class="save-badge" aria-live="polite">Saved</span>
+        </div>
+
+        <label for="personal-notes" class="sr-only">Your private Bible study notes and questions</label>
+        <textarea
+          id="personal-notes"
+          class="notes-textarea"
+          rows="6"
+          placeholder="Example: What did Paul mean in Romans 5:20? Or write a prayer request to share with the group..."
+        ></textarea>
+
+        <div class="notes-actions">
+          <button type="button" id="btn-copy-notes" class="btn-secondary">Copy My Notes</button>
+          <button type="button" id="btn-clear-notes" class="btn-ghost-danger">Clear</button>
+        </div>
+      </article>
+
+      <!-- SERIES JOURNEY -->
+      <article class="surface-card">
+        <h2>Our Series Journey So Far</h2>
+        <p class="muted-copy">Missed a week? Every study guide and slide deck is archived inside Google Classroom.</p>
+        <ol id="articles-list" class="articles-list"></ol>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 3: EASY HELP GUIDE (STEP-BY-STEP DUMB-PROOF)          -->
+    <!-- ========================================================= -->
+    <section id="tab-help" class="tab-panel" hidden aria-labelledby="help-heading">
+      <article class="surface-card">
+        <span class="eyebrow">No Tech Experience Needed</span>
+        <h1 id="help-heading" class="page-heading">Easy Step-by-Step Guide</h1>
+        <p class="body-copy">If technology ever feels frustrating, you are NOT alone! Follow these simple steps — and if you ever get stuck, call or text Pastor Joel right from the button below.</p>
+
+        <!-- ONE-TAP PASTOR HELP BOX -->
+        <div class="pastor-help-box">
+          <div>
+            <strong>Stuck Right Before Class?</strong>
+            <p>Call or text <span id="help-pastor-name">Pastor Joel Newman</span> and we will walk you right in.</p>
+          </div>
+          <div class="pastor-help-actions">
+            <a id="btn-call-pastor" class="cta-help-call" href="tel:+13215787636">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span id="help-phone-text">Call (321) 578-7636</span>
+            </a>
+            <a id="btn-sms-pastor" class="cta-help-text" href="sms:+13215787636">Text Pastor Joel</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- HOW TO JOIN THURSDAY NIGHT -->
+      <article class="surface-card">
+        <h2>How to Join on Thursday Night (3 Steps)</h2>
+        <ol class="big-steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <strong>Open This App at 5:25 PM Thursday</strong>
+              <p>Tap the <strong>LFC Study</strong> icon on your phone (or open this page) a few minutes before 5:30 PM Eastern.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <strong>Tap the Big "Join Google Meet" Button</strong>
+              <p>On a phone, Google Meet may open automatically (if you don't have the free Google Meet app yet, your phone will show a button to install it once). On a computer, it opens right in your web browser.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <strong>Tap "Allow" and Then "Join Now"</strong>
+              <p>Tap <strong>Allow</strong> when asked about your camera and microphone, then tap <strong>Join now</strong> (or <strong>Ask to join</strong>). Don't worry — you can tap the camera or microphone icon anytime to mute or turn off video!</p>
+            </div>
+          </li>
+        </ol>
+      </article>
+
+      <!-- HOW TO PUT APP ON PHONE -->
+      <article class="surface-card">
+        <h2>Put This App on Your Home Screen</h2>
+        <p class="muted-copy">Once it's on your phone screen, it opens like any regular app — no website addresses to type!</p>
+        <button type="button" id="btn-open-install-guide" class="cta-install">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 17v2a2 2 0 002 2h10a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Show Me How on My Device</span>
+        </button>
+      </article>
+
+      <!-- COMMON QUESTIONS (ACCORDIONS) -->
+      <article class="surface-card">
+        <h2>Common Questions</h2>
+
+        <details class="faq-item" open>
+          <summary>Do I have to turn my camera on?</summary>
+          <p><strong>No!</strong> We love seeing your smiling face, especially during greeting time, but you are always welcome to join with your camera turned off or just listen in.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What if I hear an echo or people can't hear me?</summary>
+          <p>Tap the screen during Google Meet to see the bottom buttons. A <strong>red microphone icon with a slash</strong> means you are muted — tap it once to speak, and tap it again to mute while listening. Keeping muted when not talking stops background noise and echo.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Google Classroom asks me for a code — what do I type?</summary>
+          <p>Type <strong><code>gces3v6c</code></strong> (all lowercase). Even easier: use the crimson <strong>Open Google Classroom</strong> button on the Home tab — it enters the code for you automatically!</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do I need a Google (Gmail) account?</summary>
+          <p>A free Google/Gmail account makes Google Meet, Classroom, and Chat super smooth. If you have an Android phone or a Gmail address, you already have one! If you need help setting one up, bring your phone on Sunday and we'll set it up together in 2 minutes.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Where is the original LFC Bible Study Google Site?</summary>
+          <p>You can still visit our Google Site anytime at <a id="legacy-site-link" href="https://sites.google.com/view/lfcbiblestudy/home" target="_blank" rel="noopener noreferrer">sites.google.com/view/lfcbiblestudy/home</a> — this app brings all of those exact links together in an easier, phone-friendly home.</p>
+        </details>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 4: INVITE A FRIEND & SUNDAY QR CODE                   -->
+    <!-- ========================================================= -->
+    <section id="tab-share" class="tab-panel" hidden aria-labelledby="share-heading">
+      <article class="surface-card share-card">
+        <span class="eyebrow">Invite Someone to Study With Us</span>
+        <h1 id="share-heading" class="page-heading">Share &amp; Scan QR Code</h1>
+        <p class="body-copy">Point any iPhone or Android camera at the code below to open this LFC Bible Study app immediately.</p>
+
+        <div class="qr-stage">
+          <div id="qr-container" class="qr-box" aria-label="QR Code for LFC Online Bible Study Portal"></div>
+          <p class="qr-caption"><strong>Life Fellowship Church Online Bible Study</strong><br>Every Thursday · 5:30 – 6:30 PM Eastern</p>
+          <p id="share-url-display" class="share-url-pill"></p>
+        </div>
+
+        <div class="share-actions-grid">
+          <button type="button" id="btn-native-share" class="cta-service cta-crimson">
+            <span>Share / Text Invite Link</span>
+            <span class="cta-arrow" aria-hidden="true">›</span>
+          </button>
+
+          <button type="button" id="btn-copy-portal-url" class="cta-service cta-outline-dark">
+            <span>Copy Website Link</span>
+            <span class="cta-arrow" aria-hidden="true">⧉</span>
+          </button>
+        </div>
+
+        <div class="print-row no-print">
+          <button type="button" id="btn-print-flyer" class="btn-secondary">Print Bulletin / Handout QR Sheet</button>
+        </div>
+
+        <div class="print-only-footer">
+          <p><strong>Google Meet Link:</strong> meet.google.com/gqi-kxrs-ptb &nbsp;|&nbsp; <strong>Class Code:</strong> gces3v6c</p>
+          <p>Life Fellowship Church of the Nazarene · Deltona, FL · www.deltonanaz.com</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer (Desktop & Bottom of Page) -->
+  <footer class="site-footer">
+    <img src="assets/lfc-logo.png" alt="Life Fellowship Church of the Nazarene" class="footer-logo" width="210" height="44">
+    <p>Deltona, Florida · <a href="https://www.deltonanaz.com" target="_blank" rel="noopener noreferrer">www.deltonanaz.com</a></p>
+    <p class="footer-verse">“Your word is a lamp to my feet and a light to my path.” — Psalm 119:105</p>
+  </footer>
+
+  <!-- Mobile Native-Style Bottom Tab Bar -->
+  <nav class="bottom-nav" aria-label="Bottom navigation">
+    <button type="button" class="bottom-tab is-active" data-tab="home" aria-current="page">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5.5v-6.5h-5V21H4a1 1 0 01-1-1v-9.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>Join</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="study">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v17H6.5A2.5 2.5 0 004 22V5.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 016.5 17H20" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Study</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="help">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.2a2.6 2.6 0 015 .8c0 1.8-2.5 2.2-2.5 3.8M12 17.5h.01" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Help</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="share">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Share</span>
+    </button>
+  </nav>
+
+  <!-- ========================================================= -->
+  <!-- INSTALL WIZARD MODAL (iPhone / Android / Computer)        -->
+  <!-- ========================================================= -->
+  <div id="install-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <img src="assets/icons/icon-192.png" alt="" width="40" height="40" class="modal-app-icon">
+          <div>
+            <h2 id="modal-title">Put LFC Bible Study on Your Phone</h2>
+            <p class="modal-sub">Free · No App Store password needed</p>
+          </div>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close install guide">✕</button>
+      </div>
+
+      <!-- Native 1-Tap Prompt Box (Shown automatically when Android/Desktop Chrome supports direct install) -->
+      <div id="modal-native-box" class="modal-native-box" hidden>
+        <p>Your device supports instant 1-tap installation!</p>
+        <button type="button" id="modal-native-install-btn" class="cta-install">Install LFC Bible Study App Now</button>
+      </div>
+
+      <!-- Device Switcher Tabs -->
+      <div class="device-tabs" role="tablist" aria-label="Choose your device">
+        <button type="button" class="device-tab is-active" role="tab" data-device="ios" aria-selected="true">iPhone / iPad</button>
+        <button type="button" class="device-tab" role="tab" data-device="android" aria-selected="false">Android</button>
+        <button type="button" class="device-tab" role="tab" data-device="desktop" aria-selected="false">Computer</button>
+      </div>
+
+      <!-- iOS Instructions -->
+      <div id="guide-ios" class="device-guide is-active">
+        <p class="device-note">Make sure you opened this page in <strong>Safari</strong> (the blue compass icon).</p>
+        <ol class="big-steps compact-steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Tap the Share button at the bottom of Safari</strong>
+              <p>It looks like a square with an arrow pointing up: <span class="inline-glyph" aria-label="Share icon">⎙ / ⬆</span></p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Scroll down and tap "Add to Home Screen"</strong>
+              <p>Look for the square icon with a plus sign (<strong>+</strong>) inside it.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Tap "Add" in the top-right corner</strong>
+              <p>You're done! Look for the <strong>LFC Study</strong> cross icon right on your Home Screen.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Android Instructions -->
+      <div id="guide-android" class="device-guide" hidden>
+        <p class="device-note">Works best in <strong>Google Chrome</strong> or <strong>Samsung Internet</strong>.</p>
+        <ol class="big-steps compact-steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Tap the 3 dots (⋮) in the top-right corner</strong>
+              <p>If you see an "Install App" button at the top of this window, tap that instead — it's even faster!</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Tap "Add to Home screen" or "Install app"</strong>
+              <p>Choose <strong>Install</strong> when your phone asks to confirm.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Find the LFC Study icon on your Home Screen</strong>
+              <p>Next Thursday, just tap that one icon and you're straight into class!</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Desktop Instructions -->
+      <div id="guide-desktop" class="device-guide" hidden>
+        <p class="device-note">Works in <strong>Google Chrome</strong> and <strong>Microsoft Edge</strong> on Windows, Mac, or Chromebook.</p>
+        <ol class="big-steps compact-steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Look at the right end of your website address bar</strong>
+              <p>Click the small computer-with-arrow <strong>Install</strong> icon (or click the <strong>Install App Now</strong> button above if shown).</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Click "Install"</strong>
+              <p>This puts a dedicated <strong>LFC Bible Study</strong> shortcut on your desktop and taskbar.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Or simply bookmark this page (Ctrl+D / ⌘+D)</strong>
+              <p>Either way, you'll have 1-click access every Thursday at 5:30 PM.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <button type="button" id="modal-done-btn" class="btn-secondary modal-done-btn">Got It — Close</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "name": "LFC Online Bible Study — Life Fellowship Church",
+  "short_name": "LFC Study",
+  "description": "One-tap portal for Life Fellowship Church Online Bible Study: Thursday Google Meet, Google Classroom study guides, Group Chat, and weekly calendar reminders.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F2EB",
+  "theme_color": "#7A1118",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "This Week's Study",
+      "short_name": "Study",
+      "description": "Read this week's lesson, scripture, and your personal notes",
+      "url": "./#study",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Easy Help Guide",
+      "short_name": "Help",
+      "description": "Step-by-step help joining class or calling Pastor Joel",
+      "url": "./#help",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

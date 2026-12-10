@@ -1,0 +1,90 @@
+{
+  "church": {
+    "name": "Life Fellowship Church of the Nazarene",
+    "shortName": "Life Fellowship Church",
+    "location": "Deltona, Florida",
+    "website": "https://www.deltonanaz.com",
+    "pastorName": "Pastor Joel Newman",
+    "helpPhoneDisplay": "(321) 578-7636",
+    "helpPhoneHref": "+13215787636"
+  },
+  "schedule": {
+    "dayOfWeek": 4,
+    "dayName": "Thursday",
+    "startHour": 17,
+    "startMinute": 30,
+    "endHour": 18,
+    "endMinute": 30,
+    "doorsOpenMinutesEarly": 15,
+    "graceMinutesAfter": 15,
+    "timeZone": "America/New_York",
+    "displayTime": "5:30 – 6:30 PM Eastern",
+    "note": "Every Thursday unless otherwise announced"
+  },
+  "announcement": {
+    "enabled": false,
+    "type": "info",
+    "title": "Special Schedule Notice",
+    "message": "Edit data/study.json and set enabled to true whenever you want to post a holiday break or special announcement here."
+  },
+  "links": {
+    "meetUrl": "https://meet.google.com/gqi-kxrs-ptb",
+    "meetCode": "gqi-kxrs-ptb",
+    "classroomUrl": "https://classroom.google.com/c/ODg1OTk0Mjg4NzUz?cjc=gces3v6c",
+    "classroomCode": "gces3v6c",
+    "chatUrl": "https://chat.google.com/room/AAQAHGLaVzw?cls=7",
+    "googleSiteUrl": "https://sites.google.com/view/lfcbiblestudy/home"
+  },
+  "currentStudy": {
+    "seriesTitle": "Foundations of Faith: Nazarene Articles of Faith",
+    "articleLabel": "Article VII · Prevenient Grace",
+    "lessonTitle": "Lesson 2: The Grace That Goes Before",
+    "scripture": "John 1:12–13; 16:8–9; Romans 5:6–8, 18, 20; Philippians 2:12–13; Titus 2:11",
+    "summary": "Before we ever reach out to God, God's grace is already reaching out to us. Join us as we explore how the grace of God through Jesus Christ awakens our hearts, enables real repentance and faith, and draws every person toward salvation.",
+    "upNext": "Lesson 3: Living Faith, Sober Warnings, and Faithful Perseverance",
+    "articles": [
+      {
+        "number": 1,
+        "title": "The Triune God",
+        "status": "completed",
+        "subtitle": "Father, Son, and Holy Spirit — one eternally existent God"
+      },
+      {
+        "number": 2,
+        "title": "Jesus Christ",
+        "status": "completed",
+        "subtitle": "Eternal Son, Promised Savior, and Only Way"
+      },
+      {
+        "number": 3,
+        "title": "The Holy Spirit",
+        "status": "completed",
+        "subtitle": "The Person, Presence, and Work of the Spirit"
+      },
+      {
+        "number": 4,
+        "title": "The Holy Scriptures",
+        "status": "completed",
+        "subtitle": "Plenary Inspiration and Authority of God's Word"
+      },
+      {
+        "number": 5,
+        "title": "Sin, Original and Personal",
+        "status": "completed",
+        "subtitle": "Understanding our fallen condition and need for grace"
+      },
+      {
+        "number": 6,
+        "title": "Atonement",
+        "status": "completed",
+        "subtitle": "The Cross of Christ and Unlimited Grace for Every Person"
+      },
+      {
+        "number": 7,
+        "title": "Prevenient Grace",
+        "status": "current",
+        "subtitle": "God's grace going before us to awaken faith and freedom"
+      }
+    ]
+  }
+}
